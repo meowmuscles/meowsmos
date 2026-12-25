@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Meowsmos Grapher</title>
+  <script src="https://cdn.jsdelivr.net/npm/mathjs@14.0.0/lib/browser/math.js"></script>
+  <link rel="stylesheet" href="style.css">
+  
+</head>
+<body>
+
+  <div class="sidebar" id = "sidebardiv">
+    <div class="toolbar">
+      <button title="Add expression" id = "add">+</button>
+      <button title="Undo">↶</button>
+      <button title="Redo">↷</button>
+      <span class="spacer"></span>
+      <button title="Settings" hidden>⚙</button> <!-- TODO: DO THIS LATER-->
+      <button title="Hide sidebar" id="hidesidebar">«</button>
+      
+    </div>
+  <div>
+
+  </div>
+    <ol class="expressions">
+      <li class="row">
+        <span class="num">1</span>
+        <input type="text" placeholder="y = x^2">
+      </li>
+      <li class="row">
+        <span class="num">2</span>
+        <input type="text">
+      </li>
+    </ol>
+  </div>
+
+  <div class="graph">
+    <canvas id="canvas"></canvas>
+    
+    <div class="zoom">
+      <button title="Zoom in">+</button>
+      <button title="Zoom out">−</button>
+      <button class="show" title="Show sidebar" id="showsidebar">»</button>
+  </div>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
